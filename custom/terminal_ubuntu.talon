@@ -1,5 +1,6 @@
 app: terminal
 app: gnome-terminal
+app: herdr
 -
 copy: key(ctrl-shift-c)
 pasta: key(ctrl-shift-v)
