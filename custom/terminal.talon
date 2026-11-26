@@ -4,6 +4,8 @@ os: linux
 and app: terminal
 os: linux
 and app: gnome-terminal
+os: linux
+and app: herdr
 os: mac
 and app: iterm2
 os: mac
