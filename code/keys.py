@@ -135,7 +135,6 @@ punctuation_words = {
     "back tick": "`",
     "grave": "`",
     "comma": ",",
-    "period": ".",
     "full stop": ".",
     "semicolon": ";",
     "colon": ":",
@@ -157,6 +156,7 @@ punctuation_words = {
 }
 symbol_key_words = {
     "dot": ".",
+    "period": ".",
     "point": ".",
     "quote": "'",
     "apostrophe": "'",
