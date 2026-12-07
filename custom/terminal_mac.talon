@@ -1,5 +1,6 @@
 app: iterm2
 app: apple_terminal
+app: herdr
 -
 copy: 
     key(cmd-c)
