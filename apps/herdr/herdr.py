@@ -6,6 +6,8 @@ os: linux
 and app.exe: herdr-app
 os: linux
 and app.name: herdr-app
+os: mac
+and app.bundle: dev.herdr.app
 """
 
 ctx = Context()
@@ -20,16 +22,36 @@ ctx.tags = [
     "user.kubectl",
 ]
 
-
 # default herdr keys, see ~/.config/herdr-app/keys.json
-@ctx.action_class("user")
-class UserActions:
+# on mac, talon's default tab/copy/paste/find keys (cmd-t, cmd-w, cmd-shift-[ ],
+# cmd-c, cmd-v, cmd-f) already match herdr's, so only tab_jump is overridden
+ctx_linux = Context()
+ctx_linux.matches = r"""
+os: linux
+app: herdr
+"""
+
+ctx_mac = Context()
+ctx_mac.matches = r"""
+os: mac
+app: herdr
+"""
+
+
+@ctx_mac.action_class("user")
+class MacUserActions:
+    def tab_jump(number: int):
+        actions.key(f"cmd-{number}")
+
+
+@ctx_linux.action_class("user")
+class LinuxUserActions:
     def tab_jump(number: int):
         actions.key(f"ctrl-{number}")
 
 
-@ctx.action_class("app")
-class AppActions:
+@ctx_linux.action_class("app")
+class LinuxAppActions:
     def tab_open():
         actions.key("ctrl-shift-t")
 
@@ -43,8 +65,8 @@ class AppActions:
         actions.key("ctrl-shift-w")
 
 
-@ctx.action_class("edit")
-class EditActions:
+@ctx_linux.action_class("edit")
+class LinuxEditActions:
     def copy():
         actions.key("ctrl-shift-c")
 

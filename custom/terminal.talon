@@ -10,6 +10,8 @@ os: mac
 and app: iterm2
 os: mac
 and app: apple_terminal
+os: mac
+and app: herdr
 -
 copy file: "cp "
 
