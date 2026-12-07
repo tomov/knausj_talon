@@ -28,6 +28,12 @@ exclamation mark: "!"
 horizontal split: ":sp "
 parentheses: "()"
 
+S S H to andromeda: "ssh tomovm@andromeda.bc.edu"
+S S H into andromeda: "ssh tomovm@andromeda.bc.edu"
+login to andromeda: "ssh tomovm@andromeda.bc.edu"
+S C P to andromeda: "scp -r  tomovm@andromeda.bc.edu"
+S C P from andromeda: "scp -r  tomovm@andromeda.bc.edu:~/"
+
 zeesh ar see: "~/.zshrc"
 
 pie: "py"
