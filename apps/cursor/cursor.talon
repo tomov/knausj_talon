@@ -2,8 +2,11 @@
 os: linux
 and app: cursor
 os: mac
-and app.name: Cursor
 and app.bundle: com.todesktop.230313mzl4w4u92
+os: mac
+and app.name: Grok Build
+os: mac
+and app.name: Cursor
 -
 search: "/"
 replace:
