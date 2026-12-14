@@ -1,5 +1,10 @@
-app.name: Cursor
-app.bundle: com.todesktop.230313mzl4w4u92
+# Cursor's app name became "Grok Build" (bundle ID unchanged); match any of these
+os: mac
+and app.bundle: com.todesktop.230313mzl4w4u92
+os: mac
+and app.name: Grok Build
+os: mac
+and app.name: Cursor
 -
 copy: key(cmd-c)
 pasta: key(cmd-v)
